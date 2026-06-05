@@ -1,0 +1,311 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\demo\\webapi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|F:\\demo\\webapi\\employeeservice\\app_start\\webapiconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|solutionrelative:employeeservice\\app_start\\webapiconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{746C66D0-C6FF-4247-9246-FF238BAFDB85}|EmployeeService.Web\\EmployeeService.Web.csproj|f:\\demo\\webapi\\employeeservice.web\\service\\employeeapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{746C66D0-C6FF-4247-9246-FF238BAFDB85}|EmployeeService.Web\\EmployeeService.Web.csproj|solutionrelative:employeeservice.web\\service\\employeeapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{746C66D0-C6FF-4247-9246-FF238BAFDB85}|EmployeeService.Web\\EmployeeService.Web.csproj|F:\\demo\\webapi\\employeeservice.web\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{746C66D0-C6FF-4247-9246-FF238BAFDB85}|EmployeeService.Web\\EmployeeService.Web.csproj|solutionrelative:employeeservice.web\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{746C66D0-C6FF-4247-9246-FF238BAFDB85}|EmployeeService.Web\\EmployeeService.Web.csproj|F:\\demo\\webapi\\employeeservice.web\\app_start\\unityconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{746C66D0-C6FF-4247-9246-FF238BAFDB85}|EmployeeService.Web\\EmployeeService.Web.csproj|solutionrelative:employeeservice.web\\app_start\\unityconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{746C66D0-C6FF-4247-9246-FF238BAFDB85}|EmployeeService.Web\\EmployeeService.Web.csproj|F:\\demo\\webapi\\employeeservice.web\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{746C66D0-C6FF-4247-9246-FF238BAFDB85}|EmployeeService.Web\\EmployeeService.Web.csproj|solutionrelative:employeeservice.web\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0DC1E23-D4DF-4783-AEFA-B3186EBF5DA5}|EmployeeService.Shared\\EmployeeService.Shared.csproj|F:\\demo\\webapi\\employeeservice.shared\\dtos\\employeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0DC1E23-D4DF-4783-AEFA-B3186EBF5DA5}|EmployeeService.Shared\\EmployeeService.Shared.csproj|solutionrelative:employeeservice.shared\\dtos\\employeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{746C66D0-C6FF-4247-9246-FF238BAFDB85}|EmployeeService.Web\\EmployeeService.Web.csproj|F:\\demo\\webapi\\employeeservice.web\\service\\iemployeeapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{746C66D0-C6FF-4247-9246-FF238BAFDB85}|EmployeeService.Web\\EmployeeService.Web.csproj|solutionrelative:employeeservice.web\\service\\iemployeeapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{746C66D0-C6FF-4247-9246-FF238BAFDB85}|EmployeeService.Web\\EmployeeService.Web.csproj|F:\\demo\\webapi\\employeeservice.web\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{746C66D0-C6FF-4247-9246-FF238BAFDB85}|EmployeeService.Web\\EmployeeService.Web.csproj|solutionrelative:employeeservice.web\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\.copilot\\plans\\plan-configure-httpclient-for-dependency-injection-with-unity.mvc5.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|MarkdownSecurePreview"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|F:\\demo\\webapi\\employeeservice\\repositories\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|solutionrelative:employeeservice\\repositories\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|F:\\demo\\webapi\\employeeservice\\repositories\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|solutionrelative:employeeservice\\repositories\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|F:\\demo\\webapi\\employeeservice\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|solutionrelative:employeeservice\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|F:\\demo\\webapi\\employeeservice\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|solutionrelative:employeeservice\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|F:\\demo\\webapi\\employeeservice\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|solutionrelative:employeeservice\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|F:\\demo\\webapi\\employeeservice\\services\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|solutionrelative:employeeservice\\services\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|F:\\demo\\webapi\\employeeservice\\app_start\\unityconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|solutionrelative:employeeservice\\app_start\\unityconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|F:\\demo\\webapi\\employeeservice\\app_start\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|solutionrelative:employeeservice\\app_start\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|F:\\demo\\webapi\\employeeservice\\data\\empdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|solutionrelative:employeeservice\\data\\empdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "F:\\demo\\webapi\\EmployeeService.Web\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "EmployeeService.Web\\Controllers\\EmployeeController.cs",
+              "ToolTip": "F:\\demo\\webapi\\EmployeeService.Web\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "EmployeeService.Web\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwBQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T01:16:46.035Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmployeeDto.cs",
+              "DocumentMoniker": "F:\\demo\\webapi\\EmployeeService.Shared\\Dtos\\EmployeeDto.cs",
+              "RelativeDocumentMoniker": "EmployeeService.Shared\\Dtos\\EmployeeDto.cs",
+              "ToolTip": "F:\\demo\\webapi\\EmployeeService.Shared\\Dtos\\EmployeeDto.cs",
+              "RelativeToolTip": "EmployeeService.Shared\\Dtos\\EmployeeDto.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T01:09:09.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Global.asax.cs",
+              "DocumentMoniker": "F:\\demo\\webapi\\EmployeeService.Web\\Global.asax.cs",
+              "RelativeDocumentMoniker": "EmployeeService.Web\\Global.asax.cs",
+              "ToolTip": "F:\\demo\\webapi\\EmployeeService.Web\\Global.asax.cs",
+              "RelativeToolTip": "EmployeeService.Web\\Global.asax.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T16:11:27.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UnityConfig.cs",
+              "DocumentMoniker": "F:\\demo\\webapi\\EmployeeService.Web\\App_Start\\UnityConfig.cs",
+              "RelativeDocumentMoniker": "EmployeeService.Web\\App_Start\\UnityConfig.cs",
+              "ToolTip": "F:\\demo\\webapi\\EmployeeService.Web\\App_Start\\UnityConfig.cs",
+              "RelativeToolTip": "EmployeeService.Web\\App_Start\\UnityConfig.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAuwBEAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T16:05:00.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeApiService.cs",
+              "DocumentMoniker": "F:\\demo\\webapi\\EmployeeService.Web\\Service\\EmployeeApiService.cs",
+              "RelativeDocumentMoniker": "EmployeeService.Web\\Service\\EmployeeApiService.cs",
+              "ToolTip": "F:\\demo\\webapi\\EmployeeService.Web\\Service\\EmployeeApiService.cs",
+              "RelativeToolTip": "EmployeeService.Web\\Service\\EmployeeApiService.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T16:01:53.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WebApiConfig.cs",
+              "DocumentMoniker": "F:\\demo\\webapi\\EmployeeService\\App_Start\\WebApiConfig.cs",
+              "RelativeDocumentMoniker": "EmployeeService\\App_Start\\WebApiConfig.cs",
+              "ToolTip": "F:\\demo\\webapi\\EmployeeService\\App_Start\\WebApiConfig.cs",
+              "RelativeToolTip": "EmployeeService\\App_Start\\WebApiConfig.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAUwBMAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T08:54:26.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "F:\\demo\\webapi\\EmployeeService.Web\\Views\\Employee\\Index.cshtml",
+              "RelativeDocumentMoniker": "EmployeeService.Web\\Views\\Employee\\Index.cshtml",
+              "ToolTip": "F:\\demo\\webapi\\EmployeeService.Web\\Views\\Employee\\Index.cshtml",
+              "RelativeToolTip": "EmployeeService.Web\\Views\\Employee\\Index.cshtml",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAABQAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-05T01:18:24.109Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "plan-configure-httpclient-for-dependency-injection-with-unity.mvc5.md [Preview]",
+              "DocumentMoniker": "C:\\Users\\User\\.copilot\\plans\\plan-configure-httpclient-for-dependency-injection-with-unity.mvc5.md",
+              "ToolTip": "C:\\Users\\User\\.copilot\\plans\\plan-configure-httpclient-for-dependency-injection-with-unity.mvc5.md [Preview]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-06-04T16:04:31.162Z",
+              "EditorCaption": " [Preview]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IEmployeeApiService.cs",
+              "DocumentMoniker": "F:\\demo\\webapi\\EmployeeService.Web\\Service\\IEmployeeApiService.cs",
+              "RelativeDocumentMoniker": "EmployeeService.Web\\Service\\IEmployeeApiService.cs",
+              "ToolTip": "F:\\demo\\webapi\\EmployeeService.Web\\Service\\IEmployeeApiService.cs",
+              "RelativeToolTip": "EmployeeService.Web\\Service\\IEmployeeApiService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAUwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T15:58:01.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "F:\\demo\\webapi\\EmployeeService\\Controllers\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "EmployeeService\\Controllers\\EmployeesController.cs",
+              "ToolTip": "F:\\demo\\webapi\\EmployeeService\\Controllers\\EmployeesController.cs",
+              "RelativeToolTip": "EmployeeService\\Controllers\\EmployeesController.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAIwD0AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T08:45:18.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EmployeeService.cs",
+              "DocumentMoniker": "F:\\demo\\webapi\\EmployeeService\\Services\\EmployeeService.cs",
+              "RelativeDocumentMoniker": "EmployeeService\\Services\\EmployeeService.cs",
+              "ToolTip": "F:\\demo\\webapi\\EmployeeService\\Services\\EmployeeService.cs",
+              "RelativeToolTip": "EmployeeService\\Services\\EmployeeService.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAowDUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T07:16:01.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EmployeeRepository.cs",
+              "DocumentMoniker": "F:\\demo\\webapi\\EmployeeService\\Repositories\\EmployeeRepository.cs",
+              "RelativeDocumentMoniker": "EmployeeService\\Repositories\\EmployeeRepository.cs",
+              "ToolTip": "F:\\demo\\webapi\\EmployeeService\\Repositories\\EmployeeRepository.cs",
+              "RelativeToolTip": "EmployeeService\\Repositories\\EmployeeRepository.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAwBEAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T07:03:17.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "F:\\demo\\webapi\\EmployeeService\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "EmployeeService\\Models\\Employee.cs",
+              "ToolTip": "F:\\demo\\webapi\\EmployeeService\\Models\\Employee.cs",
+              "RelativeToolTip": "EmployeeService\\Models\\Employee.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAkwAkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T06:52:14.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IEmployeeRepository.cs",
+              "DocumentMoniker": "F:\\demo\\webapi\\EmployeeService\\Repositories\\IEmployeeRepository.cs",
+              "RelativeDocumentMoniker": "EmployeeService\\Repositories\\IEmployeeRepository.cs",
+              "ToolTip": "F:\\demo\\webapi\\EmployeeService\\Repositories\\IEmployeeRepository.cs",
+              "RelativeToolTip": "EmployeeService\\Repositories\\IEmployeeRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T07:01:38.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IEmployeeService.cs",
+              "DocumentMoniker": "F:\\demo\\webapi\\EmployeeService\\Services\\IEmployeeService.cs",
+              "RelativeDocumentMoniker": "EmployeeService\\Services\\IEmployeeService.cs",
+              "ToolTip": "F:\\demo\\webapi\\EmployeeService\\Services\\IEmployeeService.cs",
+              "RelativeToolTip": "EmployeeService\\Services\\IEmployeeService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T07:13:37.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "F:\\demo\\webapi\\EmployeeService\\App_Start\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "EmployeeService\\App_Start\\MappingProfile.cs",
+              "ToolTip": "F:\\demo\\webapi\\EmployeeService\\App_Start\\MappingProfile.cs",
+              "RelativeToolTip": "EmployeeService\\App_Start\\MappingProfile.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAwwA8AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T07:21:39.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UnityConfig.cs",
+              "DocumentMoniker": "F:\\demo\\webapi\\EmployeeService\\App_Start\\UnityConfig.cs",
+              "RelativeDocumentMoniker": "EmployeeService\\App_Start\\UnityConfig.cs",
+              "ToolTip": "F:\\demo\\webapi\\EmployeeService\\App_Start\\UnityConfig.cs",
+              "RelativeToolTip": "EmployeeService\\App_Start\\UnityConfig.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBgAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T06:59:58.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "EmpDbContext.cs",
+              "DocumentMoniker": "F:\\demo\\webapi\\EmployeeService\\Data\\EmpDbContext.cs",
+              "RelativeDocumentMoniker": "EmployeeService\\Data\\EmpDbContext.cs",
+              "ToolTip": "F:\\demo\\webapi\\EmployeeService\\Data\\EmpDbContext.cs",
+              "RelativeToolTip": "EmployeeService\\Data\\EmpDbContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T06:55:01.523Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

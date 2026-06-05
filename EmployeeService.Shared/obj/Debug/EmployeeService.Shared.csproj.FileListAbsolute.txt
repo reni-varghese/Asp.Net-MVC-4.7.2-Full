@@ -1,0 +1,6 @@
+F:\demo\webapi\EmployeeService.Shared\obj\Debug\EmployeeService.Shared.csproj.AssemblyReference.cache
+F:\demo\webapi\EmployeeService.Shared\obj\Debug\EmployeeService.Shared.csproj.CoreCompileInputs.cache
+F:\demo\webapi\EmployeeService.Shared\bin\Debug\EmployeeService.Shared.dll
+F:\demo\webapi\EmployeeService.Shared\bin\Debug\EmployeeService.Shared.pdb
+F:\demo\webapi\EmployeeService.Shared\obj\Debug\EmployeeService.Shared.dll
+F:\demo\webapi\EmployeeService.Shared\obj\Debug\EmployeeService.Shared.pdb

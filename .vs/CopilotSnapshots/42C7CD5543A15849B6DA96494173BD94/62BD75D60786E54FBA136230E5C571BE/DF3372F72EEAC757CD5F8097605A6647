@@ -1,0 +1,42 @@
+﻿using EmployeeService.Models.Dtos;
+using System;
+using System.Collections.Generic;
+using System.Net.Http;
+
+namespace EmployeeService.Web.Service
+{
+    public class EmployeeApiService : IEmployeeApiService
+    {
+        private readonly HttpClient _httpClient;
+
+        public EmployeeApiService(HttpClient httpClient)
+        {
+            _httpClient = httpClient;
+        }
+
+        public EmployeeDto AddEmployee(EmployeeDto employee)
+        {
+            throw new NotImplementedException();
+        }
+
+        public EmployeeDto DeleteEmployee(int id)
+        {
+            throw new NotImplementedException();
+        }
+
+        public List<EmployeeDto> GetAll()
+        {
+            throw new NotImplementedException();
+        }
+
+        public EmployeeDto GetById(int id)
+        {
+            throw new NotImplementedException();
+        }
+
+        public EmployeeDto UpdateEmployee(int id, EmployeeDto employee)
+        {
+            throw new NotImplementedException();
+        }
+    }
+}

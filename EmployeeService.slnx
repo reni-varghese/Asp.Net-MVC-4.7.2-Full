@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="EmployeeService.Shared/EmployeeService.Shared.csproj" Id="c0dc1e23-d4df-4783-aefa-b3186ebf5da5" />
+  <Project Path="EmployeeService.Web/EmployeeService.Web.csproj" Id="746c66d0-c6ff-4247-9246-ff238bafdb85" />
+  <Project Path="EmployeeService/EmployeeService.csproj" Id="8c25a504-19b5-4ee5-b63d-e234cfff3a74" />
+</Solution>

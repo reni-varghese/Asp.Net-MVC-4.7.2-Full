@@ -1,0 +1,29 @@
+﻿using System.Net.Http;
+using System.Web.Mvc;
+using System.Web.WebSockets;
+using Unity;
+using Unity.Lifetime;
+using Unity.Mvc5;
+
+namespace EmployeeService.Web
+{
+    public static class UnityConfig
+    {
+        public static void RegisterComponents()
+        {
+			var container = new UnityContainer();
+            var httpClient = new HttpClient
+            {
+                BaseAddress = new System.Uri("http://localhost:5000/api/employees")
+            };
+            container.RegisterInstance<HttpClient>(httpClient, new ContainerControlledLifetimeManager());
+            
+            // register all your components with the container here
+            // it is NOT necessary to register your controllers
+            
+            // e.g. container.RegisterType<ITestService, TestService>();
+            
+            DependencyResolver.SetResolver(new UnityDependencyResolver(container));
+        }
+    }
+}
